@@ -1,4 +1,5 @@
 # Atividade-6-Yago-Richard-Luiz-Tiago-4231921388
+
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
@@ -33,7 +34,6 @@ class ServicoNotificacao {
         notificacao.enviar(mensagem);
     }
 }
-
 
 public class Main {
     public static void main(String[] args) {
